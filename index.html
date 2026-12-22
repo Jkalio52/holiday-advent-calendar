@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+	  <meta charset="UTF-8" />
+	  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	  <title>Holiday Advent Calendar & New Year Countdown</title>
+	  <link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+	
+	  <!-- Background Falling Snow Canvas -->
+	  <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+		  <!-- Celebratory Confetti Canvas -->
+	  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+	
+	  <!-- 1. Twinkling String Lights Border -->
+	  <ul class="lightrope" aria-hidden="true">
+	    <li></li><li></li><li></li><li></li><li></li><li></li>
+	    <li></li><li></li><li></li><li></li><li></li><li></li>
+	    <li></li><li></li><li></li><li></li><li></li><li></li>
+	    <li></li><li></li><li></li><li></li><li></li><li></li>
+	  </ul>
+	
+	  <header class="hero">
+	    <h1>🎄 Holiday Advent Calendar 🎄</h1>
+	    <p class="subtitle">Click a door each day to reveal a festive surprise!</p>
+	
+	    <!-- 2. New Year's Countdown Timer -->
+	    <div class="countdown-wrapper">
+	      <h2>Countdown to New Year 2027</h2>
+	      <div class="countdown" id="countdown">
+	        <div class="time-box">
+	          <span id="days">00</span>
+	          <small>Days</small>
+	        </div>
+	        <div class="time-box">
+	          <span id="hours">00</span>
+	          <small>Hours</small>
+	        </div>
+	        <div class="time-box">
+	          <span id="minutes">00</span>
+	          <small>Minutes</small>
+	        </div>
+	        <div class="time-box">
+	          <span id="seconds">00</span>
+	          <small>Seconds</small>
+	        </div>
+	      </div>
+	    </div>
+	
+	    <!-- Demo Controls (Unchecked by default) -->
+	    <div class="demo-controls">
+	      <label class="toggle-label">
+	        <input type="checkbox" id="demo-mode-toggle" />
+	        <span>Demo Mode (Unlock all doors for testing)</span>
+	      </label>
+	      <button id="test-confetti-btn" class="btn-secondary">🎉 Test New Year Confetti</button>
+	      <button id="reset-btn" class="btn-secondary">Reset Doors</button>
+	    </div>
+	  </header>
+	
+	  <!-- Status Toast Notification -->
+	  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+	
+	  <!-- 3. Digital Advent Calendar Grid -->
+	  <main class="calendar-container">
+	    <div id="calendar-grid" class="calendar-grid">
+	      <!-- Doors are generated dynamically by script.js -->
+	    </div>
+	  </main>
+	
+	  <!-- Footer -->
+	  <footer class="site-footer">
+	    <p>Made with 💙 | by Jay K.</p>
+	  </footer>
+	
+	  <script src="script.js"></script>
+	</body>
+</html>
