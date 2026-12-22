@@ -49,7 +49,7 @@ No build tools, frameworks, or dependencies are required.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Jkalio52/holiday-advent-calendar
    ```
 2. **Launch the app:** Open `index.html` directly in any modern web browser.
 3. **Preview features:** Check **Demo Mode** to test opening all 24 doors, or click **🎉 Test New Year Confetti** to preview the midnight celebration.
