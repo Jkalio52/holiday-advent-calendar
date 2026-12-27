@@ -38,7 +38,8 @@ holiday-advent-calendar/
 ├── index.html   # Page markup, string lights, countdown header, and canvases
 ├── style.css    # Theme styling, 3D door flips, glow effects, and responsive grid
 ├── script.js    # Countdown timer, calendar date logic, snow, and confetti engines
-└── README.md    # Project documentation
+├── README.md    # Project documentation
+└── LICENSE      # MIT license
 ```
 
 ---
@@ -55,5 +56,14 @@ No build tools, frameworks, or dependencies are required.
 3. **Preview features:** Check **Demo Mode** to test opening all 24 doors, or click **🎉 Test New Year Confetti** to preview the midnight celebration.
 
 ---
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Jay Kalio
+
 
 Made with ❤️ | by Jay K.
